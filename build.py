@@ -160,7 +160,7 @@ def build(now=None):
                 f'      </h1>\n'
                 f'      <p class="when"><span>{nxt["start"]} 開演</span><span>{nxt["doors"]} 開場</span>'
                 f'<span>{nxt["venue"]}（{nxt["venue_area"]}）</span></p>')
-        info = f'<b>{jp(nxt)}{nxt["start"]} 開演</b><small>{nxt["doors"]} 開場。終了は{nxt["end"]}ごろ。</small>'
+        info = f'<b>{jp(nxt)}{nxt["start"]} 開演</b><small>{nxt["doors"]}開場。終了{nxt["end"]}頃。</small>'
         footer = f'次回開催：{jp(nxt)}{nxt["venue"]}。以降の日程は決まり次第このページを更新します。'
         js = {"DOORS_OPEN": iso(nxt["doors_dt"]), "SHOW_START": iso(nxt["start_dt"]), "SHOW_END": iso(nxt["end_dt"])}
         crew_next = (f'次回 {jp(nxt)}{nxt["start"]} 開演'
